@@ -80,6 +80,38 @@ Estudiante de Ingeniería en Ciencias y Sistemas, desarrolladora de software en 
 <tr>
 <td width="50%" valign="top">
 
+### StudentScope MJ — Gestión educativa (SPA)
+
+<div align="justify">
+
+Plataforma para administrar estudiantes y cursos: altas, ediciones y bajas, búsqueda y filtros con paginación en el servidor, reportes de ingresos y retención, exportación a JSON y CSV, y cuentas con roles. Se puede instalar por separado para cada cliente.
+
+</div>
+
+<img src="https://img.shields.io/badge/-JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E" /> <img src="https://img.shields.io/badge/-Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white" /> <img src="https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" /> <img src="https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+
+[Backend](https://github.com/MariaJoseMontepequeZet/studentscope-mj-backend) · [Frontend](https://github.com/MariaJoseMontepequeZet/studentscope-mj-frontend) · [Demo](https://studentscopemj.pamcing.me/)
+
+</td>
+<td width="50%" valign="top">
+
+### SlotSpot MJ — Sistema de parqueo
+
+<div align="justify">
+
+Aplicación web para gestionar un parqueadero: registro de vehículos con validación de placa, 20 espacios, cálculo del cobro por tiempo de permanencia y reportes de ganancias. La interfaz usa Web Components y Shadow DOM, y cuenta con una API propia en FastAPI y PostgreSQL con autenticación, todavía pendiente de conectar con la web.
+
+</div>
+
+<img src="https://img.shields.io/badge/-Web%20Components-29ABE2?style=flat-square&logo=webcomponentsdotorg&logoColor=white" /> <img src="https://img.shields.io/badge/-JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E" /> <img src="https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" /> <img src="https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+
+[Backend](https://github.com/MariaJoseMontepequeZet/slotspot-mj) · [Frontend](https://github.com/MariaJoseMontepequeZet/slotspot-mj-frontend) · [Demo](https://slotspotmj.pamcing.me/)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 ### Vinkura MJ — CRM de ventas y soporte
 
 <div align="justify">
@@ -94,18 +126,6 @@ CRM web para equipos pequeños de ventas y soporte en Guatemala: clientes, leads
 
 </td>
 <td width="50%" valign="top">
-
-### StudentScope MJ — Gestión educativa
-
-<div align="justify">
-
-Plataforma para administrar estudiantes y cursos: altas, ediciones y bajas, búsqueda y filtros con paginación en el servidor, reportes de ingresos y retención, exportación a JSON y CSV, y cuentas con roles. Se puede instalar por separado para cada cliente.
-
-</div>
-
-<img src="https://img.shields.io/badge/-JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E" /> <img src="https://img.shields.io/badge/-Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white" /> <img src="https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" /> <img src="https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-
-[Backend](https://github.com/MariaJoseMontepequeZet/studentscope-mj-backend) · [Frontend](https://github.com/MariaJoseMontepequeZet/studentscope-mj-frontend) · [Demo](https://studentscopemj.pamcing.me/)
 
 </td>
 </tr>
