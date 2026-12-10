@@ -80,32 +80,32 @@ Estudiante de Ingeniería en Ciencias y Sistemas, desarrolladora de software en 
 <tr>
 <td width="50%" valign="top">
 
-### StudentScope MJ — Gestión educativa (SPA)
+### Vinkura MJ — CRM de ventas y soporte
 
 <div align="justify">
 
-Proyecto en Campuslands Guatemala (mayo 2026). Desarrolladora frontend: SPA sin frameworks con dashboard de KPIs, CRUD de estudiantes con búsqueda multicriterio, filtros y paginación, y un motor de validación con 20 reglas de negocio.
+CRM web para equipos pequeños de ventas y soporte en Guatemala: clientes, leads y pipeline, actividades, correo, tickets y reportes. Importa clientes desde CSV, controla los permisos por rol, registra una bitácora y entrega a cada cliente su propia instalación aislada.
 
 </div>
 
-<img src="https://img.shields.io/badge/-JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E" /> <img src="https://img.shields.io/badge/-Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" /> <img src="https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB" /> <img src="https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" /> <img src="https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
 
-[Backend](https://github.com/MariaJoseMontepequeZet/studentscope-mj-backend) · [Frontend](https://github.com/MariaJoseMontepequeZet/studentscope-mj-frontend) · [Demo](https://studentscopemj.pamcing.me/)
+[Sitio](https://vinkura-mj.pamcing.me/entrar)
 
 </td>
 <td width="50%" valign="top">
 
-### SlotSpot MJ — Sistema de parqueo
+### StudentScope MJ — Gestión educativa
 
 <div align="justify">
 
-Proyecto en Campuslands Guatemala (mayo 2026). Desarrolladora frontend: componentes reutilizables con **Web Components y Shadow DOM** para la gestión de espacios, registro de vehículos y cálculo de tarifas, con control de versiones en Git y flujo basado en pull requests.
+Plataforma para administrar estudiantes y cursos: altas, ediciones y bajas, búsqueda y filtros con paginación en el servidor, reportes de ingresos y retención, exportación a JSON y CSV, y cuentas con roles. Se puede instalar por separado para cada cliente.
 
 </div>
 
-<img src="https://img.shields.io/badge/-Web%20Components-29ABE2?style=flat-square&logo=webcomponentsdotorg&logoColor=white" /> <img src="https://img.shields.io/badge/-JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E" /> <img src="https://img.shields.io/badge/-Git-F05033?style=flat-square&logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/-JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E" /> <img src="https://img.shields.io/badge/-Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white" /> <img src="https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" /> <img src="https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
 
-[Backend](https://github.com/MariaJoseMontepequeZet/slotspot-mj) · [Frontend](https://github.com/MariaJoseMontepequeZet/slotspot-mj-frontend) · [Demo](https://slotspotmj.pamcing.me/)
+[Backend](https://github.com/MariaJoseMontepequeZet/studentscope-mj-backend) · [Frontend](https://github.com/MariaJoseMontepequeZet/studentscope-mj-frontend) · [Demo](https://studentscopemj.pamcing.me/)
 
 </td>
 </tr>
@@ -140,7 +140,7 @@ Proyecto en Campuslands Guatemala (mayo 2026). Desarrolladora frontend: componen
 - Analizo requerimientos antes de desarrollar y evito cambios estructurales no solicitados.
 - Prefiero entregar código limpio, completo y bien organizado por archivo.
 - Documento decisiones técnicas e instalación en cada proyecto.
-- Uso Git/GitHub con flujo basado en forks, ramas y commits descriptivos.
+- Uso Git/GitHub con ramas, pull requests y commits descriptivos.
 - Valido y pruebo mis cambios antes de entregarlos.
 
 </div>
